@@ -1,0 +1,61 @@
+.scoreDisplay {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.scoreSection, .levelSection {
+  text-align: center;
+}
+
+.scoreTitle, .levelTitle {
+  font-size: 1.2rem;
+  color: #718096;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.scoreValue, .levelValue {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #4a5568;
+}
+
+.scoreValue {
+  color: #4299e1;
+}
+
+.levelValue {
+  color: #ed8936;
+}
+
+.requiredSection {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding-top: 15px;
+  border-top: 2px solid #e2e8f0;
+}
+
+.requiredTitle {
+  font-size: 1rem;
+  color: #718096;
+  margin-bottom: 5px;
+}
+
+.requiredValue {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #48bb78;
+}
+
+@media (max-width: 768px) {
+  .scoreValue, .levelValue {
+    font-size: 2.5rem;
+  }
+  
+  .scoreDisplay {
+    gap: 15px;
+  }
+}

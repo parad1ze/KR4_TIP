@@ -1,0 +1,131 @@
+.statsContainer {
+  border-top: 2px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.basicStats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.statItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background: #f7fafc;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.statLabel {
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.statValue {
+  font-weight: bold;
+  color: #4299e1;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.toggleButton, .resetButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.toggleButton {
+  background: #edf2f7;
+  color: #4a5568;
+}
+
+.toggleButton:hover {
+  background: #e2e8f0;
+}
+
+.resetButton {
+  background: #fed7d7;
+  color: #c53030;
+}
+
+.resetButton:hover {
+  background: #feb2b2;
+}
+
+.historySection {
+  margin-top: 20px;
+}
+
+.historyTitle {
+  font-size: 1.2rem;
+  color: #4a5568;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.historyList {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f7fafc;
+}
+
+.historyItem {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+}
+
+.historyItem:last-child {
+  border-bottom: none;
+}
+
+.historyItem:nth-child(even) {
+  background: #edf2f7;
+}
+
+.emptyHistory {
+  text-align: center;
+  color: #718096;
+  font-style: italic;
+  padding: 20px;
+  background: #f7fafc;
+  border-radius: 10px;
+  border: 1px dashed #cbd5e0;
+}
+
+@media (max-width: 768px) {
+  .basicStats {
+    grid-template-columns: 1fr;
+  }
+  
+  .historyItem {
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+  
+  .toggleButton, .resetButton {
+    width: 100%;
+  }
+}
